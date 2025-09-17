@@ -1,0 +1,321 @@
+.bizgpt-product-row {
+    margin-bottom: 20px;
+}
+
+.bizgpt-ticket-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: space-between;
+}
+
+.bizgpt-ticket {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f0f0f0;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    text-align: center;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    color: #000;
+}
+
+.bizgpt-ticket:hover {
+    background-color: #B76527 !important;
+    color: white;
+    transform: scale(1.1);
+}
+
+.bizgpt-ticket.selected {
+    background-color: #B76527 !important;
+    color: white;
+    border: 2px solid #B76527;
+}
+
+.bizgpt-selected-tickets {
+    margin-top: 20px;
+}
+
+#selected_tickets_list {
+    list-style-type: none;
+    padding: 0;
+}
+
+#selected_tickets_list li {
+    margin-bottom: 10px;
+}
+
+#total_price {
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #B76527;
+}
+
+#add_to_cart {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #B76527;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+#add_to_cart:hover {
+    background-color: #B76527;
+}
+
+.screen {
+    padding: 16px;
+    text-align: center;
+    margin-bottom: 20px;
+    clip-path: polygon(5% 0%, 95% 0%, 100% 100%, 0% 100%);
+    background: #f0f0f0;
+}
+
+.bizgpt-booking-wrapper h2 {
+    text-align: center;
+    color: #B76527;
+    font-size: 32px;
+    border-bottom: 1px solid;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.bizgpt-booking-wrapper {
+    padding: 20px;
+    border: 1px solid #B76527;
+}
+
+.bizgpt-ticket-A {
+    background-color: #FFCCCC;
+}
+
+.bizgpt-ticket-B {
+    background-color: #CCFFCC;
+}
+
+.bizgpt-ticket-C {
+    background-color: #CCCCFF;
+}
+
+.bizgpt-ticket-D {
+    background-color: #FFCC99;
+}
+
+.bizgpt-ticket:hover {
+    background-color: #e6e6e6;
+}
+
+.bizgpt-ticket.selected {
+    background-color: #66cc66;
+    color: white;
+}
+
+.bizgpt-color-legend {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background-color: #f8f8f8;
+    padding: 0px 20px;
+    border-radius: 5px;
+}
+
+.bizgpt-color-legend h4 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.bizgpt-color-legend table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 0px;
+}
+
+.bizgpt-color-legend td:first-child {
+    width: 40px;
+}
+
+.bizgpt-color-legend td {
+    padding: 10px;
+}
+
+.color-box {
+    width: 30px;
+    height: 30px;
+    border: 1px solid #ddd;
+}
+
+.gap-2 {
+    gap: 16px;
+}
+
+.single_showdien{
+    padding-top: 30px;
+}
+
+.single_showdien_meta {
+    background-color: #F7F7F7;
+    padding: 8px 16px;
+    border-radius: 8px;
+}
+
+.seat {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 4px;
+    width: 40px;
+    height: 40px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    color: #000;
+}
+
+.seat.selected {
+    outline: 1px solid #A55B4B;
+    transform: scale(1.1);
+    background-color: #A55B4B !important;
+    color: #fff;
+}
+
+.seat.in-cart {
+    background: #A55B4B !important;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.seat.booked {
+    background: #ccc !important;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.seat-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.seat-label {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #000;
+    text-align: left;
+    background-color: #f7f7f7;
+    padding: 8px;
+}
+
+#seat-container .col-inner {
+    border: 2px solid #a15817;
+    padding: 16px;
+}
+
+#seat-container .col-inner #add-to-cart-btn {
+    margin: 0;
+    width: 100%;
+    background-color: #a15817;
+    padding: 10px 20px;
+    color: white;
+    border: none;
+    border-radius: 0px;
+}
+
+#selected-seats-summary {
+    padding: 15px;
+    border: 1px solid #a15817;
+    border-radius: 0px;
+    max-width: 400px;
+    margin-inline: auto;
+}
+
+#selected-seat-list li {
+    font-size: 12px;
+    margin-bottom: 0px;
+    background-color: #A0C878;
+    list-style: none;
+    margin-left: 0px;
+    padding: 8px 16px;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 99px;
+    display: inline-block;
+}
+
+#selected-seat-list {
+    display: inline-flex;
+    flex-direction: column;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.total {
+    color: #fff;
+    font-size: 18px;
+    padding: 16px;
+    text-align: center;
+    background-color: #3d3d3d;
+}
+
+#add-to-cart-btn.loading {
+    pointer-events: none;
+    opacity: 0.7;
+    position: relative;
+}
+
+#add-to-cart-btn.loading::after {
+    content: '';
+    width: 18px;
+    height: 18px;
+    border: 2px solid #fff;
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+    transform: translateY(-50%);
+}
+
+@keyframes spin {
+    to { transform: translateY(-50%) rotate(360deg); }
+}
+
+#seat-container .col-inner #add-to-cart-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.status-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+}
+.status-tag.playing {
+    background-color: #ffc107;
+    color: #000;
+}
+.status-tag.ended {
+    background-color: #dc3545;
+    color: #fff;
+}
+.status-tag.coming-soon {
+    background-color: #28a745;
+    color: #fff;
+}
+.status-tag.soon-disabled {
+    background-color: #6c757d;
+    color: #fff;
+}

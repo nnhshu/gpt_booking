@@ -1,0 +1,39 @@
+.item_field {
+    border: 1px solid #ececec;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.field_wrap {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 16px;
+    padding: 16px;
+}
+
+.item_field h4 {
+    margin: 0;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.item_field select {
+    width: 100%;
+}
+
+.item_field input[type="number"],
+.item_field input {
+    width: 100% !important;
+}
+
+.item_field h4 {
+    border-bottom: 1px solid #ececec;
+    padding-bottom: 10px;
+    font-size: 18px;
+    color: red;
+}
